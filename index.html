@@ -1,377 +1,397 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Dr. Shubham Sharma | Academic Portfolio</title>
-    <meta name="description" content="Academic portfolio of Dr. Shubham Sharma. Postdoc at MIPT. Research: QCD, TMDs, GPDs, SPD/NICA, Russia.">
-    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
-    <!-- Accessible ARIA roles and better contrast, improved nav for keyboard -->
-    <style>
-        html {
-            scroll-behavior: smooth;
-        }
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shubham Sharma | Hadron structure and J/ψ physics at NICA</title>
+<meta name="description" content="Shubham Sharma is a postdoctoral fellow in high energy physics at MIPT, Moscow. He studies the three-dimensional structure of protons and pions (PDFs, GPDs, TMDs, GTMDs) and J/ψ production at the SPD experiment at NICA.">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230C1230'/%3E%3Ccircle cx='12' cy='13' r='7' fill='%23FF4D6A' fill-opacity='.85'/%3E%3Ccircle cx='20' cy='13' r='7' fill='%232EE68A' fill-opacity='.7'/%3E%3Ccircle cx='16' cy='20' r='7' fill='%234D7CFF' fill-opacity='.75'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Source+Serif+4:ital,opsz,wght@0,8..60,400..700;1,8..60,400..700&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Shubham Sharma","jobTitle":"Postdoctoral fellow, High Energy Physics","affiliation":{"@type":"CollegeOrUniversity","name":"Moscow Institute of Physics and Technology"},"url":"https://ssharmahep.github.io/","sameAs":["https://orcid.org/0000-0002-3047-4333","https://inspirehep.net/authors/1896590","https://www.linkedin.com/in/ssharmahep/"]}
+</script>
+<style>
+:root{
+  --bg:#F5F7FA; --surface:#FFFFFF; --ink:#101828; --muted:#566074; --rule:#D8DEE8;
+  --link:#2449E0; --canvas:#0C1230;
+  --serif:"Source Serif 4", Georgia, "Times New Roman", serif;
+  --sans:"Bricolage Grotesque", "Segoe UI", system-ui, sans-serif;
+}
+@media (prefers-color-scheme: dark){
+  :root{ --bg:#0A0E1A; --surface:#121829; --ink:#E8ECF4; --muted:#9AA5BA; --rule:#252D44; --link:#8FA8FF; --canvas:#0E1534; }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--serif);font-size:1.0625rem;line-height:1.65;font-optical-sizing:auto}
+a{color:var(--link);text-decoration-thickness:1px;text-underline-offset:.18em}
+a:hover{text-decoration-thickness:2px}
+:focus-visible{outline:2px solid var(--link);outline-offset:3px;border-radius:2px}
+h1,h2,h3,h4{font-family:var(--sans);margin:0;font-weight:600;line-height:1.2;color:var(--ink)}
+p{margin:0}
+ul{list-style:none;margin:0;padding:0}
+.skip{position:absolute;left:-999px;top:0;background:var(--surface);padding:.5rem 1rem;z-index:100}
+.skip:focus{left:1rem;top:1rem}
 
-        :focus {
-            outline: 2px solid #3182ce;
-            outline-offset: 2px;
-        }
-    </style>
+/* ---------- layout ---------- */
+.shell{display:grid;grid-template-columns:12.5rem minmax(0,1fr);column-gap:4.5rem;max-width:77rem;margin:0 auto;padding:0 1.5rem}
+.rail{position:sticky;top:0;align-self:start;height:100vh;padding:2.5rem 0;display:flex;flex-direction:column;justify-content:space-between}
+.brand{display:flex;align-items:center;gap:.7rem;font-family:var(--sans);font-weight:700;font-size:1.05rem;color:var(--ink);text-decoration:none;margin-bottom:2.5rem}
+.brand svg{flex:none}
+.rail nav ul{display:flex;flex-direction:column;gap:.15rem}
+.rail nav a{display:block;padding:.3rem 0 .3rem .9rem;border-left:2px solid var(--rule);font-family:var(--sans);font-size:.95rem;color:var(--muted);text-decoration:none}
+.rail nav a:hover{color:var(--ink)}
+.rail nav a[aria-current="true"]{color:var(--ink);border-left-color:var(--link);font-weight:600}
+.rail .reach{font-family:var(--sans);font-size:.88rem;color:var(--muted);line-height:1.7}
+.rail .reach a{color:var(--muted)}
+.rail .reach a:hover{color:var(--ink)}
+main{padding:3rem 0 4rem;min-width:0;max-width:50rem}
+section{padding-top:4rem;scroll-margin-top:1rem}
+section>h2{font-size:1.85rem;letter-spacing:-.01em;margin-bottom:1.6rem;padding-top:1.1rem;border-top:1px solid var(--rule)}
+
+/* ---------- hero ---------- */
+.hero h1{font-size:clamp(2.9rem,7.4vw,5rem);font-weight:750;letter-spacing:-.03em;line-height:1;margin-bottom:1.3rem;font-variation-settings:"wdth" 100}
+.lede{font-size:1.3rem;line-height:1.5;max-width:38rem;color:var(--ink)}
+.role{font-family:var(--sans);color:var(--muted);margin-top:1rem;font-size:1rem}
+
+/* ---------- about ---------- */
+.about{display:grid;grid-template-columns:minmax(0,1fr) 11rem;gap:2rem;align-items:start}
+.about p+p{margin-top:1rem}
+.about img{width:100%;height:auto;aspect-ratio:1/1;object-fit:cover;border-radius:4px;display:block;background:var(--rule)}
+.links{display:flex;flex-wrap:wrap;gap:.4rem 1.4rem;margin-top:1.4rem;font-family:var(--sans);font-size:.98rem}
+
+/* ---------- dated rows ---------- */
+.rows>li,.plist>li{padding:0}
+.rows{display:flex;flex-direction:column;gap:1.35rem}
+.rows>li{display:grid;grid-template-columns:8.2rem minmax(0,1fr);gap:1.2rem}
+.when{font-family:var(--sans);font-size:.9rem;color:var(--muted);padding-top:.18rem;font-variant-numeric:tabular-nums}
+.rows h4,.plist h4,.proc h4{font-size:1.04rem;font-weight:600;line-height:1.3}
+.sub{color:var(--ink);margin-top:.15rem;font-size:1rem}
+.note{color:var(--muted);margin-top:.25rem;font-size:.97rem}
+li.win h4::after{content:"";display:inline-block;width:.55rem;height:.55rem;border-radius:50%;margin-left:.55rem;vertical-align:.08em;background:linear-gradient(135deg,#FF4D6A,#4D7CFF)}
+
+/* year-grouped lists */
+.yg{display:grid;grid-template-columns:4.3rem minmax(0,1fr);gap:0 1.2rem;margin-bottom:2rem}
+.yg .yr{font-size:1.15rem;color:var(--muted);font-weight:500;padding-top:.05rem;font-variant-numeric:tabular-nums}
+.yg .rows{gap:1.15rem}
+.yg .rows>li{grid-template-columns:7.2rem minmax(0,1fr)}
+.plist{display:flex;flex-direction:column;gap:1.4rem}
+.au{font-size:.97rem;margin-top:.2rem}
+.au b{font-weight:700}
+.jr{font-size:.95rem;color:var(--muted);margin-top:.15rem}
+.jr a{color:var(--link)}
+.jr .ax{margin-left:.8rem}
+.yr-inline{color:var(--muted)}
+
+/* publications toolbar */
+.bar{display:flex;flex-wrap:wrap;align-items:center;gap:.6rem 1.2rem;margin:-.4rem 0 2rem;font-family:var(--sans);font-size:.95rem}
+.seg{display:inline-flex;border:1px solid var(--rule);border-radius:6px;overflow:hidden;background:var(--surface)}
+.seg button{font:inherit;padding:.4rem .9rem;border:0;background:transparent;color:var(--muted);cursor:pointer}
+.seg button+button{border-left:1px solid var(--rule)}
+.seg button[aria-pressed="true"]{background:var(--ink);color:var(--bg);font-weight:600}
+.bar .count{color:var(--muted)}
+
+details{margin-top:2rem;border-top:1px solid var(--rule)}
+summary{cursor:pointer;font-family:var(--sans);font-weight:600;font-size:1.05rem;padding:1rem 0;list-style:none;display:flex;align-items:center;gap:.7rem}
+summary::-webkit-details-marker{display:none}
+summary::before{content:"";width:.5rem;height:.5rem;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(-45deg);transition:transform .15s}
+details[open]>summary::before{transform:rotate(45deg)}
+details .inner{padding:.4rem 0 .6rem}
+.proc{display:flex;flex-direction:column;gap:1.3rem}
+
+/* skills */
+.skills{display:grid;grid-template-columns:8.2rem minmax(0,1fr);gap:.9rem 1.2rem}
+.skills dt{font-family:var(--sans);font-size:.9rem;color:var(--muted);padding-top:.18rem}
+.skills dd{margin:0}
+
+.contact p{font-size:1.15rem}
+footer{margin-top:5rem;padding-top:1.4rem;border-top:1px solid var(--rule);font-family:var(--sans);font-size:.88rem;color:var(--muted)}
+
+/* ---------- small screens ---------- */
+@media (max-width:62rem){
+  .shell{display:block;padding:0 1.15rem}
+  .rail{position:sticky;top:0;z-index:20;height:auto;padding:.55rem 0;margin:0 -1.15rem;padding-inline:1.15rem;background:var(--bg);border-bottom:1px solid var(--rule);flex-direction:row;align-items:center;gap:1rem}
+  .rail>div:first-child{display:flex;align-items:center;gap:1rem;min-width:0;width:100%}
+  .brand{margin:0;font-size:.95rem;flex:none}
+  .brand span{display:none}
+  .rail nav{overflow-x:auto;scrollbar-width:none;min-width:0}
+  .rail nav ul{flex-direction:row;gap:.2rem;white-space:nowrap}
+  .rail nav a{border-left:0;border-bottom:2px solid transparent;padding:.35rem .6rem}
+  .rail nav a[aria-current="true"]{border-bottom-color:var(--link)}
+  .rail .reach{display:none}
+  main{padding-top:2rem}
+  section{scroll-margin-top:4rem}
+}
+@media (max-width:40rem){
+  body{font-size:1rem}
+  .about{grid-template-columns:1fr}
+  .about img{max-width:11rem;order:-1}
+  .rows>li,.yg .rows>li{grid-template-columns:1fr;gap:.1rem}
+  .yg{grid-template-columns:1fr}
+  .yg .yr{margin-bottom:.8rem}
+  .skills{grid-template-columns:1fr}
+  .skills dt{padding-top:.6rem}
+}
+@media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} summary::before{transition:none} }
+@media print{.rail,.bar{display:none}.shell{display:block}body{background:#fff;color:#000}}
+</style>
 </head>
+<body>
+<a class="skip" href="#top">Skip to content</a>
+<div class="shell">
+  <aside class="rail">
+    <div>
+      <a class="brand" href="#top" aria-label="Shubham Sharma, top of page">
+        <svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><circle cx="13" cy="14" r="8" fill="#E5384F"/><circle cx="21" cy="14" r="8" fill="#1FB46B" style="mix-blend-mode:multiply"/><circle cx="17" cy="21" r="8" fill="#3A62F0" style="mix-blend-mode:multiply"/></svg>
+        <span>Shubham Sharma</span>
+      </a>
+      <nav aria-label="Sections">
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#research">Research</a></li>
+          <li><a href="#publications">Publications</a></li>
+          <li><a href="#talks">Talks</a></li>
+          <li><a href="#path">Path</a></li>
+          <li><a href="#outreach">Outreach</a></li>
+          <li><a href="#honours">Honours</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="reach">
+      <a href="mailto:s.sharma.hep@gmail.com">s.sharma.hep@gmail.com</a><br>
+      <a href="https://inspirehep.net/authors/1896590">INSPIRE-HEP</a><br>
+      <a href="https://orcid.org/0000-0002-3047-4333">ORCID</a><br>
+      <a href="https://www.linkedin.com/in/ssharmahep/">LinkedIn</a>
+    </div>
+  </aside>
 
-<body class="bg-gray-50 text-gray-900 font-sans">
+  <main id="top">
+    <header class="hero">
+      <h1>Shubham Sharma</h1>
+      <p class="lede">I work out how quarks are arranged inside protons and pions, and how <span style="white-space:nowrap">J/ψ</span> particles are produced in proton collisions at NICA.</p>
+      <p class="role">Postdoctoral fellow, Moscow Institute of Physics and Technology</p>
 
-    <!-- Header with ARIA and proper landmarks -->
-    <header class="bg-white shadow fixed w-full top-0 left-0 z-50" role="banner">
-        <div class="max-w-6xl mx-auto flex items-center justify-between p-4">
-            <h1 class="text-xl sm:text-2xl font-bold text-gray-800">Dr. Shubham Sharma</h1>
-            <nav aria-label="Primary Navigation" class="hidden md:flex space-x-6">
-                <a href="#about" class="text-gray-700 hover:text-blue-600 focus:text-blue-600">About</a>
-                <a href="#research" class="text-gray-700 hover:text-blue-600 focus:text-blue-600">Research</a>
-                <a href="#publications" class="text-gray-700 hover:text-blue-600 focus:text-blue-600">Publications</a>
-                <a href="#events" class="text-gray-700 hover:text-blue-600 focus:text-blue-600">Conferences</a>
-                <a href="#news" class="text-gray-700 hover:text-blue-600 focus:text-blue-600">News</a>
-                <a href="#contact" class="text-gray-700 hover:text-blue-600 focus:text-blue-600">Contact</a>
-            </nav>
-            <div class="md:hidden flex items-center">
-                <button id="mobile-menu-btn" class="text-gray-700 hover:text-blue-600 focus:outline-none" aria-label="Open mobile menu" aria-expanded="false" aria-controls="mobile-menu">
-                    <svg xmlns="http://www.w3.org/2000/svg" class="h-7 w-7" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 8h16M4 16h16" />
-                    </svg>
-                </button>
-            </div>
-        </div>
-        <nav id="mobile-menu" class="md:hidden hidden bg-white border-t border-gray-100 py-2 px-6 space-y-2" aria-label="Mobile Navigation">
-            <a href="#about" class="block text-gray-700 hover:text-blue-600">About</a>
-            <a href="#research" class="block text-gray-700 hover:text-blue-600">Research</a>
-            <a href="#projects" class="block text-gray-700 hover:text-blue-600">Projects</a>
-            <a href="#conferences" class="block text-gray-700 hover:text-blue-600">Conferences</a>
-            <a href="#news" class="block text-gray-700 hover:text-blue-600">News</a>
-            <a href="#publications" class="block text-gray-700 hover:text-blue-600">Publications</a>
-            <a href="#contact" class="block text-gray-700 hover:text-blue-600">Contact</a>
-        </nav>
-        <script>
-            document.getElementById('mobile-menu-btn').onclick = function() {
-                var menu = document.getElementById('mobile-menu');
-                menu.classList.toggle('hidden');
-            }
-        </script>
     </header>
 
-    <main class="max-w-5xl mx-auto pt-24 px-4 sm:px-6 lg:px-8" role="main">
-        <!-- About Section -->
-        <section id="about" class="my-12" aria-labelledby="about-heading">
-            <div class="flex flex-col md:flex-row items-center md:items-start space-y-6 md:space-y-0 md:space-x-8">
-                <img src="profile.JPG" alt="Dr. Shubham Sharma" class="w-40 h-40 rounded-full shadow border-2 border-blue-100" />
-                <div>
-                    <h2 id="about-heading" class="text-2xl font-bold mb-4">About</h2>
-                    <p>
-                        Young Scientist (Postdoctoral Researcher) in High Energy Physics at <span class="font-semibold">Moscow Institute of Physics and Technology (MIPT)</span>, with a focus on Hadron structure and SPD/NICA physics.
-                    </p>
-                    <!--<div class="mt-4 flex flex-wrap gap-2">-->
-                    <!--  <a href="cv.pdf" class="inline-block bg-blue-600 text-white px-4 py-2 rounded hover:bg-blue-700 transition" target="_blank" rel="noopener">-->
-                    <!--    Download CV-->
-                    <!--  </a>-->
-                    <!--  <span class="text-gray-500 text-xs ml-2">Last updated: August 2025</span>-->
-                    <!--</div>-->
-                </div>
-            </div>
-        </section>
+    <section id="about" aria-labelledby="h-about">
+      <h2 id="h-about">About</h2>
+      <div class="about">
+        <div>
+          <p>I am a Young Scientist and postdoctoral fellow at MIPT in Moscow, working on hadron structure and on physics for the SPD experiment at NICA, in Dubna.</p>
+          <p>I completed my Ph.D. in computational high energy physics at NIT Jalandhar in 2024, with a thesis on the tomography of hadrons using light-front dynamics. Since December 2025 I have also been a Russian Nuclear Education Ambassador.</p>
+          <div class="links">
+            <a href="mailto:s.sharma.hep@gmail.com">Email</a>
+            <a href="https://inspirehep.net/authors/1896590">INSPIRE-HEP</a>
+            <a href="https://orcid.org/0000-0002-3047-4333">ORCID</a>
+            <a href="https://www.linkedin.com/in/ssharmahep/">LinkedIn</a>
+          </div>
+        </div>
+        <img src="profile.JPG" alt="Shubham Sharma at a conference at JINR, Dubna" width="352" height="352">
+      </div>
+      <h3 style="margin:2.6rem 0 1.2rem;font-size:1.15rem">Recent</h3>
+      <ul class="rows">
+<li><span class="when">Nov 2026</span><div><h4>Preprint: three-dimensional structure of the pion with one dynamical gluon</h4><p class="sub">In the light-cone quark model. <a href="https://arxiv.org/pdf/2611.13805">arXiv:2611.13805</a></p></div></li>
+<li><span class="when">Sep 2026</span><div><h4>Talk at NUCLEUS-2026, Khabarovsk</h4><p class="sub">J/ψ production studies at Spin Physics Detector energies</p></div></li>
+<li><span class="when">Jun 2026</span><div><h4>Outstanding Poster Award at BEACH 2026</h4><p class="sub">For the poster on inclusive J/ψ production as a probe of gluon dynamics at NICA</p></div></li>
+<li><span class="when">2026</span><div><h4>Four papers published</h4><p class="sub">Phys. Rev. C 113, Phys. Rev. D 113 and 114, and Phys. Lett. B 879; one more accepted in Eur. Phys. J. C</p></div></li>
+      </ul>
+    </section>
 
-        <section id="timeline" class="my-12" aria-labelledby="timeline-heading">
-            <h2 id="timeline-heading" class="text-2xl font-bold mb-4">Professional Experience</h2>
-            <ul class="border-l-2 border-blue-300 pl-6 space-y-6">
-                <li>
-                    <span class="text-sm text-gray-500">2025 – Present</span><br>
-                    <span class="font-semibold">Postdoctoral Researcher</span>, Moscow Institute of Physics and Technology (MIPT), Moscow, Russia
-                </li>
-                <li>
-                    <span class="text-sm text-gray-500">2026 – Present</span><br>
-                    <span class="font-semibold">Russian Nuclear Education Ambassador (RNEA)</span> <br>
-                    <span class="text-gray-700 text-sm">
-                        As Ambassador, I promote Russian nuclear education and science, support international academic cooperation, and participate in educational and outreach activities aimed at increasing awareness of nuclear technologies and research opportunities in Russia
-                    </span>
-                </li>
-                <li>
-                    <span class="text-sm text-gray-500">2022 – 2024</span><br>
-                    <span class="font-semibold">Senior Research Fellow (Ph.D.)</span>, NIT Jalandhar, Punjab, India
-                </li>
-                <li>
-                    <span class="text-sm text-gray-500">2019 – 2022</span><br>
-                    <span class="font-semibold">Junior Research Fellow (Ph.D.)</span>, NIT Jalandhar, Punjab, India
-                </li>
-                <li>
-                    <span class="text-sm text-gray-500">2019 – 2024</span><br>
-                    <span class="font-semibold">Teaching Assistant</span>, NIT Jalandhar, Punjab, India<br>
-                    <span class="text-gray-700 text-sm">
-                        Assisted in B.Tech. theory tutorials and laboratory courses, as well as M.Sc. laboratory sessions.
-                    </span>
-                </li>
-                <li>
-                    <span class="text-sm text-gray-500">July 2019 – February 2021</span><br>
-                    <span class="font-semibold">Head of Design Committee</span>, Physical Science Society, Department of Physics, NIT Jalandhar, Punjab, India
-                </li>
-                <li>
-                    <span class="text-sm text-gray-500">2018 – 2019</span><br>
-                    <span class="font-semibold">Junior Research Project Fellow</span>, SERB-DST Project “Semi-leptonic Radiative & Non-leptonic Rare B Decays in the Light-Front Quark Model,” NIT Jalandhar, Punjab, India
-                </li>
-            </ul>
-        </section>
+    <section id="research" aria-labelledby="h-research">
+      <h2 id="h-research">Research</h2>
+      <p><strong style="font-family:var(--sans);font-weight:600">Inside the proton and pion.</strong> Quarks inside a hadron carry momentum along the beam and sit at some distance from the center. Parton distribution functions (PDFs), generalized parton distributions (GPDs), transverse momentum dependent distributions (TMDs) and their joint version (GTMDs) describe different slices of that picture. I calculate them, up to twist-4, with light-front quark-diquark and quark models, and check how they relate to one another.</p>
+      <p style="margin-top:1.1rem"><strong style="font-family:var(--sans);font-weight:600">J/ψ at NICA.</strong> At the energies of the Spin Physics Detector, J/ψ production in proton-proton collisions probes the dynamics of gluons. I study the production mechanisms with Monte Carlo simulation (Pythia, Pegasus), together with colleagues at JINR.</p>
+      <h3 style="margin:2.4rem 0 1rem;font-size:1.15rem">Tools</h3>
+      <dl class="skills">
+        <dt>Physics</dt><dd>Wolfram Mathematica, Monte Carlo simulators (Pythia, Pegasus)</dd>
+        <dt>Programming</dt><dd>C++, Python, Fortran, HTML; training in machine learning and the Internet of Things</dd>
+        <dt>Documents</dt><dd>LaTeX, Microsoft Office; graphic design in Adobe Illustrator, Adobe After Effects and Canva</dd>
+      </dl>
+    </section>
 
-        <section id="research" class="my-12" aria-labelledby="research-heading">
-            <h2 id="research-heading" class="text-2xl font-bold mb-4">Research Interests</h2>
-            <ul class="list-disc pl-6 space-y-2">
-                <li>Quarkonia production at intermediate energies (SPD/NICA)</li>
-                <li>Hadron structure and higher-twist partonic distributions: PDFs, GPDs, TMDs, GTMDs
-                <li>Light-front models for non-perturbative QCD</li>
-                <li> Experience in Wolfram Mathematica, Monte Carlo Simulators (Pythia, Pegasus), Coding (python, C++, Fortran, html), documentation tools (Latex, Microsoft office), graphic designing (Canva, Adobe Illustrator, Adobe After Effects). </li>
-            </ul>
-        </section>
+    <section id="publications" aria-labelledby="h-pub">
+      <h2 id="h-pub">Publications</h2>
+      <div class="bar">
+        <div class="seg" role="group" aria-label="Filter journal papers">
+          <button type="button" id="f-all" aria-pressed="true">All papers</button>
+          <button type="button" id="f-first" aria-pressed="false">First author</button>
+        </div>
+        <span class="count" id="pcount" aria-live="polite"></span>
+        <a href="https://inspirehep.net/authors/1896590?ui-citation-summary=true">Citations on INSPIRE-HEP</a>
+      </div>
+      <div id="plists">
+<div class="yg"><h3 class="yr">2026</h3><ul class="plist">
+<li data-first="0"><h4>Three Dimensional Structure of Pion with One Dynamical Gluon in the Light-Cone Quark Model</h4><p class="au">S. Puhan, <b>S. Sharma</b>, N. Kumar</p><p class="jr"><a href="https://arxiv.org/pdf/2611.13805">Under review</a></p></li>
+<li data-first="0"><h4>Extraction of the Pion Unpolarized Quark Generalized Parton Distribution at Zero Skewness from Charge Form Factors</h4><p class="au">S. Puhan, <b>S. Sharma</b>, N. Kumar, H. Dahiya</p><p class="jr"><a href="https://arxiv.org/abs/2604.11116">Accepted in Eur. Phys. J. C</a></p></li>
+<li data-first="0"><h4>Role of higher twist distributions in the tomography of the proton</h4><p class="au">N. Kaur, <b>S. Sharma</b>, A. Jebarson A, H. Dahiya</p><p class="jr"><a href="https://doi.org/10.1103/s71d-g3fc">Phys. Rev. D 114, 014056</a></p></li>
+<li data-first="0"><h4>Mechanical properties of proton in the momentum space</h4><p class="au">N. Kaur, <b>S. Sharma</b>, A. Jebarson A, H. Dahiya</p><p class="jr"><a href="https://doi.org/10.1016/j.physletb.2026.140686">Phys. Lett. B 879, 140686</a></p></li>
+<li data-first="0"><h4>Valence quark distribution of rho meson using light-front quark model</h4><p class="au">S. Puhan, <b>S. Sharma</b>, N. Kumar, H. Dahiya</p><p class="jr"><a href="https://doi.org/10.1103/xjkc-l5tr">Phys. Rev. D 113, 036030</a> <a class="ax" href="https://arxiv.org/abs/2511.10981">arXiv:2511.10981</a></p></li>
+<li data-first="1"><h4>J/ψ production in proton-proton collisions at Spin Physics Detector energies of the JINR Nuclotron-based Ion Collider fAcility</h4><p class="au"><b>S. Sharma</b>, A. Aparin</p><p class="jr"><a href="https://journals.aps.org/prc/abstract/10.1103/xj4d-yqn7">Phys. Rev. C 113, L022201</a> <a class="ax" href="https://arxiv.org/abs/2511.03477">arXiv:2511.03477</a></p></li>
+</ul></div>
+<div class="yg"><h3 class="yr">2025</h3><ul class="plist">
+<li data-first="0"><h4>Understanding the Valence Quark Structure of the Pion through GTMDs</h4><p class="au">S. Puhan, <b>S. Sharma</b>, N. Kumar, H. Dahiya</p><p class="jr"><a href="https://doi.org/10.1093/ptep/ptaf100">Prog. Theor. Exp. Phys. 2025, 083B02</a> <a class="ax" href="https://arxiv.org/abs/2504.14982">arXiv:2504.14982</a></p></li>
+</ul></div>
+<div class="yg"><h3 class="yr">2024</h3><ul class="plist">
+<li data-first="0"><h4>Deciphering Twist-3 Chiral-Even GPDs in the Light-Front Quark-Diquark Model</h4><p class="au">S. Jain, <b>S. Sharma</b>, H. Dahiya</p><p class="jr"><a href="https://journals.aps.org/prd/abstract/10.1103/PhysRevD.110.094030">Phys. Rev. D 110, 094030</a> <a class="ax" href="https://arxiv.org/abs/2408.07332">arXiv:2408.07332</a></p></li>
+<li data-first="1"><h4>Unraveling sub-leading twist GTMDs of proton using LFQDM</h4><p class="au"><b>S. Sharma</b>, S. Jain, H. Dahiya</p><p class="jr"><a href="https://journals.aps.org/prd/abstract/10.1103/PhysRevD.110.074025">Phys. Rev. D 110, 074025</a> <a class="ax" href="https://arxiv.org/abs/2408.07716">arXiv:2408.07716</a></p></li>
+<li data-first="1"><h4>TMD Relations: Insights from a Light-Front Quark-Diquark Model</h4><p class="au"><b>S. Sharma</b>, S. Puhan, N. Kumar, H. Dahiya</p><p class="jr"><a href="https://doi.org/10.1093/ptep/ptae150">Prog. Theor. Exp. Phys. 2024, 103B05</a> <a class="ax" href="https://arxiv.org/abs/2405.13727">arXiv:2405.13727</a></p></li>
+<li data-first="1"><h4>Exploring twist-4 chiral-even GPDs in the light-front quark-diquark model</h4><p class="au"><b>S. Sharma</b>, H. Dahiya</p><p class="jr"><a href="https://www.sciencedirect.com/science/article/pii/S0550321324000889">Nucl. Phys. B 1001, 116522</a> <a class="ax" href="https://arxiv.org/abs/2310.03463">arXiv:2310.03463</a></p></li>
+<li data-first="0"><h4>T-even TMDs for the spin-0 pseudo-scalar mesons upto twist-4 using light-front formalism</h4><p class="au">S. Puhan, <b>S. Sharma</b>, N. Kaur, N. Kumar, H. Dahiya</p><p class="jr"><a href="https://link.springer.com/article/10.1007/JHEP02(2024)075">JHEP 02, 075</a> <a class="ax" href="https://arxiv.org/abs/2310.03464">arXiv:2310.03464</a></p></li>
+</ul></div>
+<div class="yg"><h3 class="yr">2023</h3><ul class="plist">
+<li data-first="1"><h4>Twist-4 proton GTMDs in the light-front quark–diquark model</h4><p class="au"><b>S. Sharma</b>, H. Dahiya</p><p class="jr"><a href="https://epja.epj.org/articles/epja/abs/2023/10/10050_2023_Article_1156/10050_2023_Article_1156.html">Eur. Phys. J. A 59, 235</a> <a class="ax" href="https://arxiv.org/abs/2310.03592">arXiv:2310.03592</a></p></li>
+<li data-first="1"><h4>Sub-leading twist transverse momentum dependent parton distributions in the light-front quark-diquark model</h4><p class="au"><b>S. Sharma</b>, N. Kumar, H. Dahiya</p><p class="jr"><a href="https://www.sciencedirect.com/science/article/pii/S0550321323001761">Nucl. Phys. B 992, 116247</a> <a class="ax" href="https://arxiv.org/abs/2302.07165">arXiv:2302.07165</a></p></li>
+</ul></div>
+<div class="yg"><h3 class="yr">2022</h3><ul class="plist">
+<li data-first="1"><h4>Twist-4 T-even proton TMDs in the light-front quark-diquark model</h4><p class="au"><b>S. Sharma</b>, H. Dahiya</p><p class="jr"><a href="https://www.worldscientific.com/doi/abs/10.1142/S0217751X22502050">Int. J. Mod. Phys. A 37, 2250205</a> <a class="ax" href="https://arxiv.org/abs/2301.09536">arXiv:2301.09536</a></p></li>
+</ul></div>
 
+      </div>
+      <details>
+        <summary>Conference proceedings (9)</summary>
+        <div class="inner"><ul class="proc">
+<li><h4>Investigating Skewness Effects in Proton GPD H̃<sub>2T</sub><sup>ν</sup> Using LFQDM</h4><p class="au"><b>S. Sharma</b>, S. Jain, H. Dahiya</p><p class="jr"><a href="https://link.springer.com/book/10.1007/978-981-95-1513-4">Springer Proc. Phys. 432, 1033–1036</a> <span class="yr-inline">(2026)</span></p></li>
+<li><h4>Study of the subleading twist GTMD E<sub>21</sub> for proton in light-front quark-diquark model</h4><p class="au">S. Jain, <b>S. Sharma</b>, H. Dahiya</p><p class="jr"><a href="https://doi.org/10.22323/1.483.0071">PoS QCHSC24, 071</a> <span class="yr-inline">(2025)</span></p></li>
+<li><h4>Twist-3 GPD xE<sub>2T</sub><sup>ν</sup> of proton in LFQDM</h4><p class="au">S. Jain, <b>S. Sharma</b>, H. Dahiya</p><p class="jr"><a href="https://inspirehep.net/conferences/2872160?ui-citation-summary=true">DAE Symp. Nucl. Phys. 68, 915–916</a> <span class="yr-inline">(2025)</span></p></li>
+<li><h4>Investigation on the higher twist TMD h<sub>3</sub> for proton in the light-front quark-diquark model</h4><p class="au"><b>S. Sharma</b>, H. Dahiya</p><p class="jr"><a href="https://link.springer.com/book/9789819702886">Springer Proc. Phys. 304, 852–854</a> <span class="yr-inline">(2024)</span></p></li>
+<li><h4>Analysis of the higher twist GTMD F<sub>31</sub> for proton in the light-front quark-diquark model</h4><p class="au"><b>S. Sharma</b>, H. Dahiya</p><p class="jr"><a href="https://arxiv.org/pdf/2307.07252">DIS 2023 Proceedings, arXiv:2307.07252</a> <span class="yr-inline">(2023)</span></p></li>
+<li><h4>Unpolarized TMDs of proton in the light-front quark-diquark model</h4><p class="au"><b>S. Sharma</b>, N. Kumar, H. Dahiya</p><p class="jr"><a href="https://inspirehep.net/files/5861636b158235ce38e55925b8100d95">DAE Symp. Nucl. Phys. 66, 883–884</a> <span class="yr-inline">(2023)</span></p></li>
+<li><h4>Examination of subleading twist proton TMD g<sub>T</sub><sup>ν</sup> in the light-front quark-diquark model</h4><p class="au"><b>S. Sharma</b>, N. Kumar, H. Dahiya</p><p class="jr"><a href="https://www.epj-conferences.org/articles/epjconf/abs/2022/18/epjconf_confxv2022_06004/epjconf_confxv2022_06004.html">EPJ Web Conf. 274, 06004</a> <span class="yr-inline">(2022)</span></p></li>
+<li><h4>T-odd quark-gluon-quark correlation function in the light-front quark-diquark model</h4><p class="au"><b>S. Sharma</b>, N. Kumar, H. Dahiya</p><p class="jr"><a href="https://scipost.org/SciPostPhysProc.8.170">SciPost Phys. Proc. 8, 170</a> <span class="yr-inline">(2022)</span></p></li>
+<li><h4>Unpolarized TMD of ρ meson in light-front holographic model</h4><p class="au">N. Kaur, <b>S. Sharma</b>, H. Dahiya</p><p class="jr"><a href="https://inspirehep.net/files/219c8695432e6fb26c3cf294448b50ce">DAE Symp. Nucl. Phys. 64, 631–632</a> <span class="yr-inline">(2019)</span></p></li>
+        </ul></div>
+      </details>
+    </section>
 
-        <!-- Publications Section -->
-        <section id="publications" class="my-12" aria-labelledby="publications-heading">
-            <h2 id="publications-heading" class="text-2xl font-bold mb-4">Selected Publications</h2>
-            <ul class="space-y-5 pl-2">
-                                <li>
-                    <span class="block font-semibold">
-                        S. Puhan, S. Sharma, N. Kumar,
-                        "Three Dimensional Structure of Pion with One Dynamical Gluon in the Light-Cone Quark Model"
-                    </span>
-                    [<a href="https://arxiv.org/pdf/2611.13805" class="text-blue-700 underline" target="_blank">arxiv:2611.13805</a>]
-                </li>
-                <li>
-                    <span class="block font-semibold">
-                        S. Puhan, S. Sharma, N. Kumar, H. Dahiya,
-                        "Valence quark distribution of rho meson using light-front quark model"
-                    </span>
-                    [<a href="https://arxiv.org/abs/2511.10981" class="text-blue-700 underline" target="_blank">arXiv:2511.10981</a>]
-                </li>
-                <li>
-                    <span class="block font-semibold">
-                        S. Sharma, A. Aparin,
-                        "Probing J/ψ Production Mechanisms in Proton-Proton Collisions at SPD/NICA Energies"
-                    </span>
-                    [<a href="https://arxiv.org/abs/2511.03477" class="text-blue-700 underline" target="_blank">arXiv:2511.03477</a>]
-                </li>
-                <li>
-                    <span class="block font-semibold">
-                        S. Puhan, S. Sharma, N. Kumar, H. Dahiya,
-                        "Understanding the Valence Quark Structure of the Pion through GTMDs"
-                    </span>
-                    Prog. Theor. Exp. Phys. (2025), <a href="https://doi.org/10.1093/ptep/ptaf100" target="_blank" class="text-blue-700 underline">doi:10.1093/ptep/ptaf100</a>
-                    [<a href="https://arxiv.org/abs/2504.14982" class="text-blue-700 underline" target="_blank">arXiv:2504.14982</a>]
-                </li>
-                <li>
-                    <span class="block font-semibold">
-                        S. Jain, S. Sharma, H. Dahiya,
-                        "Deciphering twist-3 chiral-even GPDs in the light-front quark-diquark model"
-                    </span>
-                    Phys. Rev. D 110 (9), 094030 (2024),
-                    <a href="https://doi.org/10.1103/PhysRevD.110.094030" target="_blank" class="text-blue-700 underline">doi:10.1103/PhysRevD.110.094030</a>
-                    [<a href="https://arxiv.org/abs/2408.07332" class="text-blue-700 underline" target="_blank">arXiv:2408.07332</a>]
-                </li>
-                <li>
-                    <span class="block font-semibold">
-                        S. Sharma, S. Jain, H. Dahiya,
-                        "Unraveling subleading twist GTMDs of proton using light-front quark-diquark model"
-                    </span>
-                    Phys. Rev. D 110 (7), 074025 (2024),
-                    <a href="https://doi.org/10.1103/PhysRevD.110.074025" target="_blank" class="text-blue-700 underline">doi:10.1103/PhysRevD.110.074025</a>
-                    [<a href="https://arxiv.org/abs/2408.07716" class="text-blue-700 underline" target="_blank">arXiv:2408.07716</a>]
-                </li>
-                <li>
-                    <span class="block font-semibold">
-                        S. Sharma, S. Puhan, N. Kumar, H. Dahiya,
-                        "TMD Relations: Insights from a Light-Front Quark–Diquark Model"
-                    </span>
-                    PTEP 2024 (10), 103B05 (2024),
-                    <a href="https://doi.org/10.1093/ptep/ptae150" target="_blank" class="text-blue-700 underline">doi:10.1093/ptep/ptae150</a>
-                    [<a href="https://arxiv.org/abs/2405.13727" class="text-blue-700 underline" target="_blank">arXiv:2405.13727</a>]
-                </li>
-                <li>
-                    <span class="block font-semibold">
-                        S. Sharma, H. Dahiya,
-                        "Exploring twist-4 chiral-even GPDs in the light-front quark-diquark model"
-                    </span>
-                    Nucl. Phys. B 1001, 116522 (2024),
-                    <a href="https://doi.org/10.1016/j.nuclphysb.2024.116522" target="_blank" class="text-blue-700 underline">doi:10.1016/j.nuclphysb.2024.116522</a>
-                    [<a href="https://arxiv.org/abs/2310.03463" class="text-blue-700 underline" target="_blank">arXiv:2310.03463</a>]
-                </li>
-                <li>
-                    <span class="block font-semibold">
-                        S. Puhan, S. Sharma, N. Kaur, N. Kumar, H. Dahiya,
-                        "T-even TMDs for the spin-0 pseudo-scalar mesons upto twist-4 using light-front formalism"
-                    </span>
-                    JHEP 02, 075 (2024),
-                    <a href="https://doi.org/10.1007/JHEP02(2024)075" target="_blank" class="text-blue-700 underline">doi:10.1007/JHEP02(2024)075</a>
-                    [<a href="https://arxiv.org/abs/2310.03464" class="text-blue-700 underline" target="_blank">arXiv:2310.03464</a>]
-                </li>
-                <li>
-                    <span class="block font-semibold">
-                        S. Sharma, H. Dahiya,
-                        "Twist-4 proton GTMDs in the light-front quark–diquark model"
-                    </span>
-                    Eur. Phys. J. A 59 (10), 235 (2023),
-                    <a href="https://doi.org/10.1140/epja/s10050-023-01156-8" target="_blank" class="text-blue-700 underline">doi:10.1140/epja/s10050-023-01156-8</a>
-                    [<a href="https://arxiv.org/abs/2310.03592" class="text-blue-700 underline" target="_blank">arXiv:2310.03592</a>]
-                </li>
-                <li>
-                    <span class="block font-semibold">
-                        S. Sharma, N. Kumar, H. Dahiya,
-                        "Sub-leading twist transverse momentum dependent parton distributions in the light-front quark-diquark model"
-                    </span>
-                    Nucl. Phys. B 992, 116247 (2023),
-                    <a href="https://doi.org/10.1016/j.nuclphysb.2023.116247" target="_blank" class="text-blue-700 underline">doi:10.1016/j.nuclphysb.2023.116247</a>
-                    [<a href="https://arxiv.org/abs/2302.07165" class="text-blue-700 underline" target="_blank">arXiv:2302.07165</a>]
-                </li>
-                <li>
-                    <span class="block font-semibold">
-                        S. Sharma, H. Dahiya,
-                        "Twist-4 T-even proton TMDs in the light-front quark-diquark model"
-                    </span>
-                    Int. J. Mod. Phys. A 37 (34), 2250205 (2022),
-                    <a href="https://doi.org/10.1142/S0217751X22502050" target="_blank" class="text-blue-700 underline">doi:10.1142/S0217751X22502050</a>
-                    [<a href="https://arxiv.org/abs/2301.09536" class="text-blue-700 underline" target="_blank">arXiv:2301.09536</a>]
-                </li>
-            </ul>
-            <p class="mt-4">
-                <a href="https://inspirehep.net/authors/1896590?ui-citation-summary=true" class="text-blue-600 underline" target="_blank" rel="noopener">
-                    View complete publication list on Inspire-HEP →
-                </a>
-            </p>
-        </section>
+    <section id="talks" aria-labelledby="h-talks">
+      <h2 id="h-talks">Talks, posters and schools</h2>
+<div class="yg"><h3 class="yr">2026</h3><ul class="rows">
+<li><span class="when">Sep 21–26</span><div><h4>NUCLEUS-2026 (LXXVI International Conference)</h4><p class="sub">Pacific National University, Khabarovsk</p><p class="note">Talk: “J/ψ Production Studies at Spin Physics Detector Energies”</p></div></li>
+<li><span class="when">Jul 17</span><div><h4>Group meeting hosted by Prof. Chueng-Ryong Ji</h4><p class="sub">North Carolina State University</p><p class="note">Talk: “J/ψ Production Studies at SPD Energies”, on quarkonium production and its relevance to the SPD program</p></div></li>
+<li class="win"><span class="when">Jun 8–12</span><div><h4>BEACH 2026, XVI International Conference on Beauty, Charm, Hyperons in Hadronic Interactions</h4><p class="sub">Florence, Italy</p><p class="note">Remote poster “Inclusive J/ψ Production as a Probe of Gluon Dynamics at NICA”. Received the Outstanding Poster Award.</p></div></li>
+<li><span class="when">March</span><div><h4>Spin Physics Ahead of NICA SPD</h4><p class="sub">JINR, Dubna</p><p class="note">Attended; discussions on the spin structure of protons and deuterons and the physics potential of the SPD experiment</p></div></li>
+</ul></div>
+<div class="yg"><h3 class="yr">2025</h3><ul class="rows">
+<li><span class="when">Sep 15–20</span><div><h4>XXVIth International Baldin Seminar on High Energy Physics Problems</h4><p class="sub">JINR, Dubna, Russia</p><p class="note">Talk</p></div></li>
+<li><span class="when">Jul 1–6</span><div><h4>Nucleus 2025</h4><p class="sub">Saint Petersburg State University, Russia</p><p class="note">Presented work</p></div></li>
+</ul></div>
+<div class="yg"><h3 class="yr">2024</h3><ul class="rows">
+<li><span class="when">May 28 – Jun 15</span><div><h4>39th Annual Hampton University Graduate Studies (HUGS 2024)</h4><p class="sub">Jefferson Lab, USA</p><p class="note">Presented work</p></div></li>
+<li><span class="when">Jan 28 – Feb 9</span><div><h4>Probing Hadron Structure at the Electron-Ion Collider (school and workshop)</h4><p class="sub">ICTS-TIFR, Bengaluru, India</p><p class="note">Talk</p></div></li>
+</ul></div>
+<div class="yg"><h3 class="yr">2023</h3><ul class="rows">
+<li><span class="when">Dec 11–15</span><div><h4>International School for Strangeness Nuclear Physics 2023</h4><p class="sub">Tohoku University, Japan</p><p class="note">Online presentation</p></div></li>
+<li><span class="when">Oct 16–19</span><div><h4>India-JINR Workshop on Elementary Particle and Nuclear Physics, and Condensed Matter Research</h4><p class="sub">JINR, Dubna, Russia</p><p class="note">Presented work</p></div></li>
+<li><span class="when">Jun 5–16</span><div><h4>CFNS Summer School on the Physics of the Electron-Ion Collider</h4><p class="sub">Stony Brook University, USA</p><p class="note">Presented work, with full financial support</p></div></li>
+<li><span class="when">May 12</span><div><h4>8th HEPCATS Meeting</h4><p class="sub">NIT Jalandhar, India</p><p class="note">Presentation</p></div></li>
+<li class="win"><span class="when">Feb 28</span><div><h4>National Science Day, Institution Innovation Council</h4><p class="sub">NIT Jalandhar, India</p><p class="note">Best poster award</p></div></li>
+<li><span class="when">Jan 27</span><div><h4>7th HEPCATS Meeting</h4><p class="sub">IIT Mandi, India</p><p class="note">Attended</p></div></li>
+<li><span class="when">Jan 16–20</span><div><h4>DAE-BRNS Workshop on Hadron Physics 2023</h4><p class="sub">NIT Jalandhar, India</p><p class="note">Oral presentation</p></div></li>
+</ul></div>
+<div class="yg"><h3 class="yr">2022</h3><ul class="rows">
+<li><span class="when">Dec 12–16</span><div><h4>XXVth DAE-BRNS HEP Symposium 2022</h4><p class="sub">IISER Mohali, India</p><p class="note">Poster</p></div></li>
+<li><span class="when">Aug 1–6</span><div><h4>XVth Quark Confinement and the Hadron Spectrum Conference</h4><p class="sub">University of Stavanger, Norway</p><p class="note">Work presented</p></div></li>
+</ul></div>
+      <details>
+        <summary>Earlier courses, workshops and webinars</summary>
+        <div class="inner"><ul class="rows">
+<li><span class="when">Jan 4–8, 2023</span><div><h4>LaTeX for Beginners (workshop)</h4><p class="sub">NIT Jalandhar</p></div></li>
+<li><span class="when">Sep 18–22, 2020</span><div><h4>Advances in High Energy Physics (TEQIP-III online short course)</h4><p class="sub">NIT Jalandhar</p></div></li>
+<li><span class="when">Aug 31 – Sep 4, 2020</span><div><h4>Use of LaTeX in Typesetting Technical Documents (workshop)</h4><p class="sub">NIT Jalandhar</p></div></li>
+<li><span class="when">Jun 22, 2020</span><div><h4>Webinar: Future of Quantum Computing, Prof. Arvind</h4><p class="sub">NIT Jalandhar</p></div></li>
+<li><span class="when">Jun 19, 2020</span><div><h4>Webinar: Neutrinos, The Nobel Connection, Prof. Srubabati Goswami</h4><p class="sub">NIT Jalandhar</p></div></li>
+<li><span class="when">Dec 1–10, 2019</span><div><h4>XVIth Workshop on High Energy Physics Phenomenology (WHEPP 2019)</h4><p class="sub">IIT Guwahati</p></div></li>
+<li><span class="when">Jul 15–19, 2019</span><div><h4>Emerging Fields in High Energy Physics (TEQIP-III short course)</h4><p class="sub">NIT Jalandhar</p></div></li>
+        </ul></div>
+      </details>
+    </section>
 
-        <!-- Conferences Section -->
+    <section id="path" aria-labelledby="h-path">
+      <h2 id="h-path">Positions and education</h2>
+      <ul class="rows">
+<li><span class="when">Dec 2025 – present</span><div><h4>Russian Nuclear Education Ambassador (RNEA)</h4><p class="sub">Russia</p><p class="note">Promoting Russian nuclear education and science, supporting international academic cooperation, and taking part in outreach that raises awareness of nuclear technologies and research opportunities in Russia.</p></div></li>
+<li><span class="when">Jul 2025 – present</span><div><h4>Young Scientist, postdoctoral fellow</h4><p class="sub">Moscow Institute of Physics and Technology (MIPT), Moscow, Russia</p></div></li>
+<li><span class="when">Mar 2022 – Nov 2024</span><div><h4>Senior Research Ph.D. Fellow</h4><p class="sub">Department of Physics, NIT Jalandhar, Punjab, India</p></div></li>
+<li><span class="when">Jul 2019 – Mar 2022</span><div><h4>Junior Research Ph.D. Fellow</h4><p class="sub">Department of Physics, NIT Jalandhar, Punjab, India</p></div></li>
+<li><span class="when">Jul 2019 – Jul 2024</span><div><h4>Teaching Assistant</h4><p class="sub">NIT Jalandhar, Punjab, India</p><p class="note">About 8 hours a week: B.Tech. theory tutorials and laboratories, and M.Sc. laboratory courses.</p></div></li>
+<li><span class="when">Jul 2019 – Feb 2021</span><div><h4>Head of Design Committee</h4><p class="sub">Physical Science Society, Department of Physics, NIT Jalandhar</p></div></li>
+<li><span class="when">Sep 2018 – Jul 2019</span><div><h4>Junior Research Project Fellow</h4><p class="sub">SERB-DST project EMR/2017/001549, NIT Jalandhar</p><p class="note">“Semi-leptonic Radiative &amp; Non-leptonic Rare B Decays in the Light-Front Quark Model”</p></div></li>
+<li><span class="when">May – Sep 2018</span><div><h4>Science Teacher</h4><p class="sub">Self-employed, Amritsar, Punjab, India</p><p class="note">Taught science and mathematics at the intermediate level.</p></div></li>
+<li><span class="when">Jul – Dec 2017</span><div><h4>M.Sc. project</h4><p class="sub">Guru Nanak Dev University, Amritsar, supervised by Dr. S. S. Malik</p><p class="note">“Quarks World: Quest for the Ultimate Particle”</p></div></li>
+      </ul>
+      <h3 style="margin:3rem 0 1.4rem;font-size:1.3rem">Education</h3>
+      <ul class="rows">
+<li><span class="when">2019 – 2024</span><div><h4>Ph.D., Computational High Energy Physics</h4><p class="sub">Dr. B.R. Ambedkar National Institute of Technology (NIT), Jalandhar, India. Completed October 28, 2024. CGPA 8.25/10.</p><p class="note">Thesis: “Tomography of Hadrons Using Light-Front Dynamics”. Supervisor: Dr. Harleen Dahiya.</p></div></li>
+<li><span class="when">2016 – 2018</span><div><h4>M.Sc., Physics</h4><p class="sub">Guru Nanak Dev University, Amritsar, India. CGPA 9.32/10.</p></div></li>
+<li><span class="when">2013 – 2016</span><div><h4>B.Sc., Non-Medical</h4><p class="sub">Guru Nanak Dev University, Amritsar, India. 75.17%.</p></div></li>
+      </ul>
+    </section>
 
-        <section id="events" class="my-12" aria-labelledby="events-heading">
-            <h2 id="events-heading" class="text-2xl font-bold mb-4"> Selected Conferences, Workshops & Schools</h2>
-            <ul class="border-l-2 border-blue-300 pl-6 space-y-6">
-                <li>
-                    <span class="text-sm text-gray-500">Sept 15 – Sept 20, 2025</span><br>
-                    <span class="font-semibold">XXVIth International
-                        Baldin Seminar on High Energy Physics Problems it</span>, Dubna, Russia — Participated and Presented work
-                </li>
-                <li>
-                    <span class="text-sm text-gray-500">July 1 – July 6, 2025</span><br>
-                    <span class="font-semibold">Nucleus 2025 (Ядро)</span>, Saint Petersburg, Russia — Participated and Presented work
-                </li>
-                <li>
-                    <span class="text-sm text-gray-500">May 28 – June 15, 2024</span><br>
-                    <span class="font-semibold">39th Annual Hampton University Graduate Studies (HUGS 2024) Program</span>, Jefferson Lab, USA — Participated and Presented work
-                </li>
-                <li>
-                    <span class="text-sm text-gray-500">Jan 28 – Feb 9, 2024</span><br>
-                    <span class="font-semibold">International School and Workshop on Probing Hadron Structure at the Electron-Ion Collider</span>, ICTS-TIFR, Bengaluru, India — Participated and Presented work
-                </li>
-                <li>
-                    <span class="text-sm text-gray-500">Dec 11 – 15, 2023</span><br>
-                    <span class="font-semibold">International School for Strangeness Nuclear Physics 2023</span>, Tohoku University, Japan — Participated and Presented work online
-                </li>
-                <li>
-                    <span class="text-sm text-gray-500">Oct 16 – 19, 2023</span><br>
-                    <span class="font-semibold">India-JINR Workshop on Elementary Particle and Nuclear Physics, and Condensed Matter Research</span>, Joint Institute for Nuclear Research, Dubna, Russia — Participated and Presented work
-                </li>
-                <li>
-                    <span class="text-sm text-gray-500">June 5 – 16, 2023</span><br>
-                    <span class="font-semibold">2023 CFNS Summer School on the Physics of the Electron-Ion Collider</span>, Stony Brook University, NY, USA — Participated and Presented work
-                </li>
-                <li>
-                    <span class="text-sm text-gray-500">May 12, 2023</span><br>
-                    <span class="font-semibold">8th HEPCATS Meeting</span>, NIT Jalandhar, Punjab, India — Participated and Presented work
-                </li>
-                <li>
-                    <span class="text-sm text-gray-500">Feb 28, 2023</span><br>
-                    <span class="font-semibold">National Science Day</span>, NIT Jalandhar, Punjab, India — Received best poster award
-                </li>
-                <li>
-                    <span class="text-sm text-gray-500">Jan 16 – 20, 2023</span><br>
-                    <span class="font-semibold">DAE-BRNS Workshop on Hadron Physics 2023</span>, NIT Jalandhar, Punjab, India — Participated and Presented work
-                </li>
-                <li>
-                    <span class="text-sm text-gray-500">Dec 12 – 16, 2022</span><br>
-                    <span class="font-semibold">XXV DAE-BRNS HEP Symposium 2022</span>, IISER Mohali, Punjab, India — Presented a poster
-                </li>
-                <li>
-                    <span class="text-sm text-gray-500">Sep 18 – 22, 2020</span><br>
-                    <span class="font-semibold">TEQIP-III Advances in High Energy Physics Course</span>, NIT Jalandhar, Punjab, India — Participated
-                </li>
-                <li>
-                    <span class="text-sm text-gray-500">Dec 1 – 10, 2019</span><br>
-                    <span class="font-semibold">XVI Workshop on High Energy Physics Phenomenology (WHEPP 2019)</span>, IIT Guwahati, Assam, India — Participated
-                </li>
-                <li>
-                    <span class="text-sm text-gray-500">July 15 – 19, 2019</span><br>
-                    <span class="font-semibold">TEQIP-III Emerging Fields in High Energy Physics Course</span>, NIT Jalandhar, Punjab, India — Participated
-                </li>
-            </ul>
-            <!--  <p class="mt-2 text-xs text-gray-500">-->
-            <!--  <a href="YOUR_FULL_LIST_LINK" target="_blank" class="text-blue-600 underline">View complete list (PDF)</a>-->
-            <!--</p>-->
-        </section>
+    <section id="outreach" aria-labelledby="h-out">
+      <h2 id="h-out">Outreach</h2>
+      <ul class="rows">
+<li><span class="when">Jun 2026</span><div><h4>BRICS Quantum Forum</h4><p class="sub">Invited as an RNEA Ambassador</p><p class="note">Foresight session talk “The Quantum World We Choose to Build” (Quantum Future 2035–2050), and a closed-door discussion with scientists, policymakers and experts on quantum technologies and international collaboration.</p></div></li>
+<li><span class="when">Jun 2026</span><div><h4>Obninsk NEW 2026 International Youth Nuclear Forum</h4><p class="sub">RNEA representative</p><p class="note">Shared career advice with students through the media and joined discussions with leaders from Rosatom, IAEA, ITER, academia and international organizations on nuclear science, education and cooperation.</p></div></li>
+<li><span class="when">May 2026</span><div><h4>Press interview, Science Communication Center &amp; Za Nauku</h4><p class="sub">My first as a postdoctoral researcher at MIPT</p><p class="note">Featured alongside postdocs from other disciplines, on my path into science, my research at MIPT and what comes next. <a href="https://zanauku.ru/2026/05/05/phystech-postdocs-path-scientist/">Read the interview</a></p></div></li>
+<li><span class="when">Apr 24, 2026</span><div><h4>Webinar: Seeing The Invisible, Radiation Detection and Measurement</h4><p class="sub">Organized by RNEA</p><p class="note">Delivered a talk.</p></div></li>
+<li><span class="when">Feb 2026</span><div><h4>Public Talk: Powerful Presentations</h4><p class="sub">Certification course, Star Talk Moscow, through the RNEA program</p><p class="note">Training in public speaking, storytelling and effective communication.</p></div></li>
+      </ul>
+    </section>
 
+    <section id="honours" aria-labelledby="h-hon">
+      <h2 id="h-hon">Honours and qualifications</h2>
+      <ul class="rows" style="gap:.8rem">
+<li><span class="when">2026</span><div><h4>Outstanding Poster Award, BEACH 2026</h4></div></li>
+<li><span class="when">2026</span><div><h4>Invited participation and foresight talk, BRICS Quantum Forum</h4></div></li>
+<li><span class="when">2023</span><div><h4>Best poster award, National Science Day, NIT Jalandhar</h4></div></li>
+<li><span class="when">2021</span><div><h4>Qualified National Eligibility Test (NET) for Assistant Professor</h4></div></li>
+<li><span class="when">2020</span><div><h4>Qualified Joint Entrance Screening Test (JEST)</h4></div></li>
+<li><span class="when">2019</span><div><h4>Qualified GATE, All India Rank 1744, score 393</h4></div></li>
+<li><span class="when">2018</span><div><h4>Qualified GATE, All India Rank 1789, score 389</h4></div></li>
+<li><span class="when">2016</span><div><h4>Qualified Joint Admission Test for Masters (IIT-JAM)</h4></div></li>
+      </ul>
+    </section>
 
-        <!--<section id="conferences" class="my-12" aria-labelledby="conferences-heading">-->
-        <!--  <h2 id="conferences-heading" class="text-2xl font-bold mb-4">Selected Conferences & Workshops</h2>-->
-        <!--  <ul class="list-disc pl-6 space-y-2">-->
-        <!--    <li>Invited Talk: Spin Physics Symposium, NICA-JINR, Dubna, 2025</li>-->
-        <!--    <li>International: QCD@Work, Bari, Italy, 2024</li>-->
-        <!--    <li>Workshop Presentation: TMD Workshop, DESY, Hamburg, 2023</li>-->
-        <!-- Add other major events; keep the list short (3-6) -->
-        <!--  </ul>-->
-        <!--  <p class="mt-2 text-xs text-gray-500">-->
-        <!--    <a href="YOUR_FULL_LIST_LINK" target="_blank" class="text-blue-600 underline">View complete list (PDF)</a>-->
-        <!--  </p>-->
-        <!--</section>-->
+    <section id="contact" class="contact" aria-labelledby="h-con">
+      <h2 id="h-con">Contact</h2>
+      <p><a href="mailto:s.sharma.hep@gmail.com">s.sharma.hep@gmail.com</a></p>
+      <div class="links">
+        <a href="https://inspirehep.net/authors/1896590">INSPIRE-HEP</a>
+        <a href="https://orcid.org/0000-0002-3047-4333">ORCID</a>
+        <a href="https://www.linkedin.com/in/ssharmahep/">LinkedIn</a>
+      </div>
+    </section>
 
-        <!--        <li>-->
-        <!--      <span class="text-sm text-gray-500">Sept 15 – Sept 20, 2025</span><br>-->
-        <!--      <span class="font-semibold">XXVIth International-->
-        <!--Baldin Seminar on High Energy Physics Problems it</span>, Dubna, Russia — Participated and Presented work-->
-        <!--    </li>-->
+    <footer>Last updated December 2026.</footer>
+  </main>
+</div>
 
+<script>
+(function(){
+  /* ---------- publication filter ---------- */
+  var bAll=document.getElementById('f-all'), bFirst=document.getElementById('f-first'), cnt0=document.getElementById('pcount');
+  var items=[].slice.call(document.querySelectorAll('#plists li'));
+  function apply(first){
+    var shown=0;
+    items.forEach(function(li){ var ok=!first||li.dataset.first==='1'; li.hidden=!ok; if(ok) shown++; });
+    [].forEach.call(document.querySelectorAll('#plists .yg'),function(g){ g.hidden=!g.querySelector('li:not([hidden])'); });
+    bAll.setAttribute('aria-pressed',String(!first)); bFirst.setAttribute('aria-pressed',String(first));
+    cnt0.textContent=shown+' of '+items.length+' papers';
+  }
+  bAll.onclick=function(){apply(false)}; bFirst.onclick=function(){apply(true)}; apply(false);
 
-        <!-- News Section -->
-        <section id="news" class="my-12" aria-labelledby="news-heading">
-            <h2 id="news-heading" class="text-2xl font-bold mb-4">News & Updates</h2>
-            <ul class="space-y-3">
-                <li>
-                    <span class="font-semibold">[21-26/09/2026]</span> Delivered a presentation: "J/ψ Production Production Studies at Spin Physics Detector Energies" at the LXXVI International Conference (NUCLEUS-2026), hosted by Pacific National University, Khabarovsk, Russia.
-                </li>
-                <li>
-                    <span class="font-semibold">[14/11/2025]</span> Preprint released: "Valence quark distribution of rho meson using light-front quark model" (<a href="https://arxiv.org/abs/2511.10981" class="underline text-blue-600" target="_blank">arXiv</a>)
-                </li>
-                <li>
-                    <span class="font-semibold">[05/11/2025]</span> Preprint released: "Probing J/ψ Production Mechanisms in Proton-Proton Collisions at SPD/NICA Energies" (<a href="https://arxiv.org/abs/2511.03477" class="underline text-blue-600" target="_blank">arXiv</a>)
-                </li>
-                <li>
-                    <span class="font-semibold">[20/09/2025]</span> Attended XXVIth International
-                    Baldin Seminar on High Energy Physics Problems (Dubna)—presented work on hadron structure.
-                </li>
-                <li>
-                    <span class="font-semibold">[05/08/2025]</span> <a href="https://linkedin.com/in/ssharmahep/detail/recent-activity/shares/" class="underline text-blue-600" target="_blank" rel="noopener">See my recent LinkedIn post</a>
-                </li>
-                <!-- Any other news: new paper, grant, media -->
-            </ul>
-            <p class="mt-2 text-xs text-gray-500">Academic updates. For more detail, connect via LinkedIn.</p>
-        </section>
-
-        <!-- Contact -->
-        <section id="contact" class="my-12" aria-labelledby="contact-heading">
-            <h2 id="contact-heading" class="text-2xl font-bold mb-4">Contact</h2>
-            <p>Email: <a href="mailto:s.sharma.hep@gmail.com" class="text-blue-600 hover:underline">s.sharma.hep@gmail.com</a></p>
-            <div class="mt-2 flex flex-wrap items-center gap-4">
-                <a href="https://inspirehep.net/authors/1896590" class="text-blue-600 hover:underline" target="_blank" rel="noopener">Inspire-HEP</a>
-                <a href="https://linkedin.com/in/ssharmahep" class="text-blue-600 hover:underline" target="_blank" rel="noopener">LinkedIn</a>
-                <a href="https://orcid.org/0000-0002-3047-4333" class="text-blue-600 hover:underline" target="_blank" rel="noopener">ORCID</a>
-            </div>
-        </section>
-    </main>
-
-    <footer class="bg-gray-100 text-center py-4 mt-12 text-sm text-gray-600" role="contentinfo">
-        © 2025 Dr. Shubham Sharma | Last updated: December 2026
-    </footer>
+  /* ---------- active section in the nav ---------- */
+  var links={}; [].forEach.call(document.querySelectorAll('.rail nav a'),function(a){links[a.getAttribute('href').slice(1)]=a;});
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){
+      es.forEach(function(e){ if(e.isIntersecting){ for(var k in links) links[k].removeAttribute('aria-current'); var a=links[e.target.id]; if(a){a.setAttribute('aria-current','true'); if(innerWidth<=992) a.scrollIntoView({inline:'center',block:'nearest'});} } });
+    },{rootMargin:'-20% 0px -70% 0px'});
+    Object.keys(links).forEach(function(id){var s=document.getElementById(id); if(s) io.observe(s);});
+  }
+})();
+</script>
 </body>
-
 </html>
